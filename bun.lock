@@ -10001,6 +10001,19 @@
         "tslib": "^2.3.0",
       },
     },
+    "packages/pieces/community/voicefinder": {
+      "name": "@activepieces/piece-voicefinder",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+      },
+      "devDependencies": {
+        "tslib": "^2.3.0",
+      },
+    },
     "packages/pieces/community/voipstudio": {
       "name": "@activepieces/piece-voipstudio",
       "version": "0.2.4",
@@ -13102,6 +13115,8 @@
     "@activepieces/piece-visible": ["@activepieces/piece-visible@workspace:packages/pieces/community/visible"],
 
     "@activepieces/piece-vlm-run": ["@activepieces/piece-vlm-run@workspace:packages/pieces/community/vlm-run"],
+
+    "@activepieces/piece-voicefinder": ["@activepieces/piece-voicefinder@workspace:packages/pieces/community/voicefinder"],
 
     "@activepieces/piece-voipstudio": ["@activepieces/piece-voipstudio@workspace:packages/pieces/community/voipstudio"],
 
